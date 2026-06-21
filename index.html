@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VigilReport — ADR & Medical Device Adverse Event Reporting (PvPI/MvPI aligned)</title>
+  <meta name="description" content="Capture suspected adverse drug reactions and medical device adverse events in a PvPI/MvPI-aligned, submission-ready format." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">+</span>
+      <div>
+        <h1>VigilReport</h1>
+        <p class="tagline">ADR &amp; Medical Device Adverse Event Reporting</p>
+      </div>
+    </div>
+    <nav class="main-nav" id="main-nav">
+      <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+      <a href="#/report/drug" data-route="report-drug">+ Drug ADR</a>
+      <a href="#/report/device" data-route="report-device">+ Device Event</a>
+      <a href="#/about" data-route="about">About / PvPI</a>
+    </nav>
+  </header>
+
+  <main id="view" class="view" aria-live="polite"></main>
+
+  <footer class="app-footer">
+    <p>
+      VigilReport is an open data-capture tool aligned to PvPI/MvPI form fields and ICH E2B(R3) structure.
+      It is <strong>not</strong> an official Government of India system. Formal submission requires coordination with IPC/PvPI.
+    </p>
+    <p>PvPI Helpline (toll-free): 1800-180-3024</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/schema.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
